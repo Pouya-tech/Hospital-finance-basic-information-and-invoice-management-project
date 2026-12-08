@@ -1,0 +1,98 @@
+/* فقط تنظیم اندازهٔ لوگو؛ چیدمان را AdminLTE مدیریت می‌کند */
+.app-sidebar .brand-image {
+    width: 2rem;
+    height: 2rem;
+    object-fit: contain;
+}
+
+/* راست‌چین کردن نوشته‌های سایدبار */
+.app-sidebar .nav-link {
+    text-align: right;
+}
+
+/* ==========================================
+   استایل اختصاصی لایت مود برای سایدبار
+   ========================================== */
+html[data-bs-theme="light"] .app-sidebar {
+    background-color: #ffffff !important;
+    border-inline-end: 1px solid #e5e7eb !important;
+    box-shadow: -2px 0 10px rgba(0, 0, 0, 0.03) !important;
+}
+
+/* هدر و نام برند سایدبار */
+html[data-bs-theme="light"] .app-sidebar .sidebar-brand {
+    background-color: #ffffff !important;
+    border-bottom: 1px solid #f1f5f9 !important;
+}
+
+html[data-bs-theme="light"] .app-sidebar .brand-link,
+html[data-bs-theme="light"] .app-sidebar .brand-text {
+    color: #1e293b !important;
+}
+
+/* فیلد جستجو */
+html[data-bs-theme="light"] .app-sidebar .sidebar-search .form-control {
+    background-color: #f8fafc !important;
+    border-color: #e2e8f0 !important;
+    color: #334155 !important;
+}
+
+html[data-bs-theme="light"] .app-sidebar .sidebar-search .form-control::placeholder {
+    color: #94a3b8 !important;
+}
+
+/* عناوین و هدر بخش‌ها (مثل اطلاعات پایه) */
+html[data-bs-theme="light"] .app-sidebar .nav-header {
+    color: #64748b !important;
+}
+
+/* لینک‌ها و آیتم‌های منو در حالت عادی */
+html[data-bs-theme="light"] .app-sidebar .nav-link {
+    color: #475569 !important;
+}
+
+html[data-bs-theme="light"] .app-sidebar .nav-link .nav-icon,
+html[data-bs-theme="light"] .app-sidebar .nav-link .nav-arrow {
+    color: #64748b !important;
+}
+
+/* حالت هوور (Hover) */
+html[data-bs-theme="light"] .app-sidebar .nav-link:hover,
+html[data-bs-theme="light"] .app-sidebar .nav-link:focus {
+    background-color: #f1f5f9 !important;
+    color: #0f172a !important;
+}
+
+html[data-bs-theme="light"] .app-sidebar .nav-link:hover .nav-icon,
+html[data-bs-theme="light"] .app-sidebar .nav-link:hover .nav-arrow {
+    color: #0f172a !important;
+}
+
+/* آیتم فعال (Active) - مثلا در صفحه پرونده‌ها */
+html[data-bs-theme="light"] .app-sidebar .nav-link.active,
+html[data-bs-theme="light"] .app-sidebar .sidebar-menu .nav-item.menu-open > .nav-link {
+    background-color: #0284c7 !important; /* یا رنگ تم پروژه‌تان */
+    color: #ffffff !important;
+}
+
+html[data-bs-theme="light"] .app-sidebar .nav-link.active .nav-icon,
+html[data-bs-theme="light"] .app-sidebar .nav-link.active .nav-arrow,
+html[data-bs-theme="light"] .app-sidebar .sidebar-menu .nav-item.menu-open > .nav-link .nav-icon,
+html[data-bs-theme="light"] .app-sidebar .sidebar-menu .nav-item.menu-open > .nav-link .nav-arrow {
+    color: #ffffff !important;
+}
+
+/* دکمه مستندات پایین منو */
+html[data-bs-theme="light"] .app-sidebar .border-top {
+    border-color: #e2e8f0 !important;
+}
+
+html[data-bs-theme="light"] .app-sidebar .btn-outline-light {
+    color: #0284c7 !important;
+    border-color: #0284c7 !important;
+}
+
+html[data-bs-theme="light"] .app-sidebar .btn-outline-light:hover {
+    color: #ffffff !important;
+    background-color: #0284c7 !important;
+}

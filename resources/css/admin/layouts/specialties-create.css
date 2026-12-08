@@ -1,0 +1,102 @@
+@charset "UTF-8";
+/*
+ * Hospital Financial Dashboard - Specialty Form Theme
+ * Clean, modern RTL dark mode styling for AdminLTE 4 + Bootstrap 5
+ */
+
+:root {
+    --hospital-bg: #0f172a;
+    --hospital-surface: #1e293b;
+    --hospital-surface-hover: #273548;
+    --hospital-primary: #176b87;
+    --hospital-primary-light: #38bdf8;
+    --hospital-teal: #159a9c;
+    --hospital-text: #f8fafc;
+    --hospital-text-muted: #94a3b8;
+    --hospital-border: rgba(148, 163, 184, 0.15);
+}
+
+/* هدر و عنوان‌ها */
+h1 {
+    color: var(--hospital-text) !important;
+}
+
+/* کارت فرم */
+.card {
+    background-color: var(--hospital-surface) !important;
+    border-color: var(--hospital-border) !important;
+    border-radius: 0.875rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+/* اینپوت‌ها و کادرها */
+.form-control, 
+.input-group-text {
+    background-color: rgba(15, 23, 42, 0.6) !important;
+    border-color: var(--hospital-border) !important;
+    color: var(--hospital-text) !important;
+}
+
+.form-control:focus {
+    border-color: var(--hospital-primary-light) !important;
+    box-shadow: 0 0 0 0.25rem rgba(56, 189, 248, 0.25) !important;
+}
+
+.form-control::placeholder {
+    color: var(--hospital-text-muted) !important;
+    opacity: 0.7;
+}
+
+/* برچسب‌ها و راهنماها */
+.form-label, 
+.form-check-label {
+    color: var(--hospital-text) !important;
+}
+
+.text-secondary, 
+small.text-muted {
+    color: var(--hospital-text-muted) !important;
+}
+
+/* سوییچ فعال/غیرفعال */
+.form-check-input {
+    background-color: rgba(15, 23, 42, 0.8);
+    border-color: var(--hospital-border);
+}
+
+.form-check-input:checked {
+    background-color: var(--hospital-primary-light) !important;
+    border-color: var(--hospital-primary-light) !important;
+}
+
+/* دکمه‌ها */
+.btn-light {
+    background-color: var(--hospital-surface-hover) !important;
+    border-color: var(--hospital-border) !important;
+    color: var(--hospital-text) !important;
+}
+
+.btn-light:hover {
+    background-color: rgba(255, 255, 255, 0.1) !important;
+    color: var(--hospital-text) !important;
+}
+
+.btn-outline-secondary {
+    border-color: var(--hospital-border) !important;
+    color: var(--hospital-text-muted) !important;
+}
+
+.btn-outline-secondary:hover {
+    background-color: var(--hospital-surface-hover) !important;
+    color: var(--hospital-text) !important;
+}
+
+.btn-primary {
+    background-color: var(--hospital-primary) !important;
+    border-color: var(--hospital-primary) !important;
+}
+
+.btn-primary:hover {
+    background-color: var(--hospital-teal) !important;
+    border-color: var(--hospital-teal) !important;
+}

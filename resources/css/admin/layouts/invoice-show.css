@@ -1,0 +1,261 @@
+/* =========================================================
+   1. متغیرهای رنگی برای Light و Dark
+   ========================================================= */
+
+/* حالت پیش‌فرض و حالت Light */
+:root,
+html[data-bs-theme="light"] {
+    --inv-body-bg: #f8fafc;
+    --inv-card-bg: #ffffff;
+    --inv-header-bg: #f8fafc;
+    --inv-border-color: #e2e8f0;
+    --inv-text-main: #1e293b;
+    --inv-text-muted: #64748b;
+    --inv-highlight-bg: #f1f5f9;
+    --inv-input-bg: #ffffff;
+    --inv-input-border: #cbd5e1;
+    --inv-table-th-bg: #f8fafc;
+    --inv-table-th-color: #334155;
+    --inv-table-hover: #f1f5f9;
+}
+
+/* حالت Dark */
+html[data-bs-theme="dark"] {
+    --inv-body-bg: #0f172a;
+    --inv-card-bg: #1e293b;
+    --inv-header-bg: #172033;
+    --inv-border-color: #334155;
+    --inv-text-main: #f8fafc;
+    --inv-text-muted: #94a3b8;
+    --inv-highlight-bg: #0f172a;
+    --inv-input-bg: #0f172a;
+    --inv-input-border: #475569;
+    --inv-table-th-bg: #172033;
+    --inv-table-th-color: #e2e8f0;
+    --inv-table-hover: rgba(255, 255, 255, 0.04);
+}
+
+/* =========================================================
+   2. اصلاح کارت‌ها و متون صفحه
+   ========================================================= */
+.invoice-show {
+    color: var(--inv-text-main) !important;
+}
+
+.invoice-show h1,
+.invoice-show h2,
+.invoice-show h3,
+.invoice-show h4,
+.invoice-show h5,
+.invoice-show h6 {
+    color: var(--inv-text-main) !important;
+}
+
+.invoice-show .text-muted {
+    color: var(--inv-text-muted) !important;
+}
+
+/* کارت‌های فاکتور */
+.invoice-card {
+    background-color: var(--inv-card-bg) !important;
+    border: 1px solid var(--inv-border-color) !important;
+    border-radius: 0.75rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    margin-bottom: 1.5rem;
+    overflow: hidden;
+}
+
+.invoice-card > .card-header {
+    background-color: var(--inv-header-bg) !important;
+    border-bottom: 1px solid var(--inv-border-color) !important;
+    color: var(--inv-text-main) !important;
+    padding: 0.85rem 1.25rem;
+}
+
+.invoice-card > .card-body {
+    background-color: var(--inv-card-bg) !important;
+    color: var(--inv-text-main) !important;
+    padding: 1.25rem;
+}
+
+/* =========================================================
+   3. ردیف‌های دوطرفه و باکس‌های برجسته
+   ========================================================= */
+.invoice-info-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.invoice-info-row {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    padding: 0.65rem 0.5rem;
+    border-bottom: 1px dashed var(--inv-border-color) !important;
+}
+
+.invoice-info-row:last-child {
+    border-bottom: none !important;
+}
+
+.invoice-info-row .item-label {
+    color: var(--inv-text-muted) !important;
+    font-size: 0.875rem;
+}
+
+.invoice-info-row .item-value {
+    color: var(--inv-text-main) !important;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+/* باکس‌های برجسته سهم بیمار و مانده بدهی */
+.invoice-highlight-box {
+    background-color: var(--inv-highlight-bg) !important;
+    border: 1px solid var(--inv-border-color) !important;
+    border-radius: 0.5rem;
+    padding: 0.75rem 1rem;
+    margin-top: 0.5rem;
+}
+
+/* =========================================================
+   4. هماهنگ‌سازی جدول با لایت و دارک
+   ========================================================= */
+.invoice-show .table {
+    --bs-table-bg: var(--inv-card-bg) !important;
+    --bs-table-color: var(--inv-text-main) !important;
+    --bs-table-border-color: var(--inv-border-color) !important;
+    margin-bottom: 0;
+}
+
+.invoice-table thead th {
+    background-color: var(--inv-table-th-bg) !important;
+    color: var(--inv-table-th-color) !important;
+    border-bottom: 1px solid var(--inv-border-color) !important;
+    padding: 0.85rem 1rem;
+    font-weight: 700;
+}
+
+.invoice-table tbody td {
+    background-color: var(--inv-card-bg) !important;
+    color: var(--inv-text-main) !important;
+    border-bottom: 1px solid var(--inv-border-color) !important;
+    padding: 0.85rem 1rem;
+    vertical-align: middle;
+}
+
+.invoice-table tbody tr:hover td {
+    background-color: var(--inv-table-hover) !important;
+}
+
+/* =========================================================
+   5. فرم‌ها و ورودی‌ها
+   ========================================================= */
+.invoice-card .form-label {
+    color: var(--inv-text-main) !important;
+    font-weight: 500;
+}
+
+.invoice-card .form-control,
+.invoice-card .form-select {
+    background-color: var(--inv-input-bg) !important;
+    color: var(--inv-text-main) !important;
+    border: 1px solid var(--inv-input-border) !important;
+}
+
+.invoice-card .form-control:focus,
+.invoice-card .form-select:focus {
+    background-color: var(--inv-input-bg) !important;
+    color: var(--inv-text-main) !important;
+    border-color: #3b82f6 !important;
+    box-shadow: 0 0 0 0.2rem rgba(59, 130, 246, 0.2) !important;
+}
+
+.invoice-section-divider {
+    border-top: 1px solid var(--inv-border-color) !important;
+}
+.invoice-payment-label {
+    display: block;
+    min-height: 1.5rem;
+}
+.invoice-payment-control,
+.invoice-payment-button-wrap {
+    margin-top: 1.5rem;
+}
+
+@media (max-width: 767.98px) {
+    .invoice-payment-control,
+    .invoice-payment-button-wrap {
+        margin-top: 0;
+    }
+}
+@media print {
+    /* ۱. مخفی کردن تمام اجزای زائد پنل (سایدبار، هدر، فوتر AdminLTE و دکمه‌ها) */
+    aside,
+    nav,
+    header,
+    footer,
+    .sidebar,
+    .navbar,
+    .app-sidebar,
+    .app-header,
+    .main-sidebar,
+    .main-header,
+    .app-footer,
+    .main-footer,
+    .btn,
+    .btn-group,
+    .alert,
+    .breadcrumb {
+        display: none !important;
+    }
+
+    /* ۲. تنظیم صفحه برای چاپ روی کاغذ سفید و تمام‌عرض */
+    html,
+    body {
+        background: #ffffff !important;
+        color: #000000 !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    .invoice-show {
+        padding: 0 !important;
+        margin: 0 !important;
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    /* ۳. تنظیم استایل کارت‌ها و جداول روی کاغذ */
+    .card {
+        border: 1px solid #dee2e6 !important;
+        box-shadow: none !important;
+        background-color: #ffffff !important;
+        color: #000000 !important;
+    }
+
+    .card-header {
+        background-color: #f8f9fa !important;
+        color: #000000 !important;
+        border-bottom: 1px solid #dee2e6 !important;
+    }
+
+    .table {
+        color: #000000 !important;
+    }
+
+    .table th,
+    .table td {
+        border-color: #dee2e6 !important;
+    }
+
+    /* ۴. جلوگیری از شکستن ردیف‌های جدول در مرز صفحات */
+    tr {
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+    body footer.app-footer {
+        display: none !important;
+    }
+}

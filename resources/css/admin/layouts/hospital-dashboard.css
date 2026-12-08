@@ -1,0 +1,187 @@
+@charset "UTF-8";
+
+/* رنگ‌های مخصوص داشبورد؛ بدون تغییر رنگ سایر صفحات پنل */
+.hospital-dashboard {
+    --hospital-bg: #0f172a;
+    --hospital-surface: #1e293b;
+    --hospital-surface-hover: #273548;
+    --hospital-primary: #176b87;
+    --hospital-primary-light: #38bdf8;
+    --hospital-text: #f8fafc;
+    --hospital-text-muted: #94a3b8;
+    --hospital-border: rgba(148, 163, 184, 0.15);
+    --hospital-success: #4ade80;
+    --hospital-warning: #facc15;
+    --hospital-info: #22d3ee;
+}
+
+[data-bs-theme="light"] .hospital-dashboard {
+    --hospital-bg: #f1f5f9;
+    --hospital-surface: #ffffff;
+    --hospital-surface-hover: #f8fafc;
+    --hospital-primary: #0e7490;
+    --hospital-primary-light: #0e7490;
+    --hospital-text: #1e293b;
+    --hospital-text-muted: #64748b;
+    --hospital-border: rgba(15, 23, 42, 0.12);
+    --hospital-success: #16a34a;
+    --hospital-warning: #ca8a04;
+    --hospital-info: #0891b2;
+}
+
+/* داشبورد داخل app-main قرار می‌گیرد؛ چیدمان اصلی با AdminLTE است */
+.hospital-dashboard {
+    width: 100%;
+    min-width: 0;
+    min-height: 100%;
+    padding: 1rem;
+    box-sizing: border-box;
+    direction: rtl;
+    text-align: right;
+    color: var(--hospital-text);
+    background-color: var(--hospital-bg);
+}
+
+.hospital-dashboard .dashboard-title,
+.hospital-dashboard .card-title,
+.hospital-dashboard .card-text {
+    color: var(--hospital-text);
+}
+
+.hospital-dashboard .text-muted {
+    color: var(--hospital-text-muted) !important;
+}
+
+/* کارت‌های Bootstrap در محدودهٔ داشبورد */
+.hospital-dashboard .card {
+    color: var(--hospital-text);
+    background-color: var(--hospital-surface);
+    border: 1px solid var(--hospital-border);
+    border-radius: 1rem;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+    transition:
+        box-shadow 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.hospital-dashboard .card:hover {
+    border-color: var(--hospital-primary);
+    box-shadow: 0 10px 20px rgba(15, 23, 42, 0.12);
+}
+
+.hospital-dashboard .card-header {
+    color: var(--hospital-text);
+    background-color: var(--hospital-surface);
+    border-bottom: 1px solid var(--hospital-border);
+}
+
+.hospital-dashboard .stat-card {
+    height: 100%;
+    min-height: 9rem;
+}
+
+.hospital-dashboard .stat-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 3.5rem;
+    width: 3.5rem;
+    height: 3.5rem;
+    border-radius: 0.75rem;
+    font-size: 1.5rem;
+}
+
+.hospital-dashboard .stat-icon-primary {
+    color: var(--hospital-primary-light);
+    background-color: rgba(56, 189, 248, 0.15);
+}
+
+.hospital-dashboard .stat-icon-success {
+    color: var(--hospital-success);
+    background-color: rgba(34, 197, 94, 0.15);
+}
+
+.hospital-dashboard .stat-icon-warning {
+    color: var(--hospital-warning);
+    background-color: rgba(234, 179, 8, 0.15);
+}
+
+.hospital-dashboard .stat-icon-info {
+    color: var(--hospital-info);
+    background-color: rgba(6, 182, 212, 0.15);
+}
+
+.hospital-dashboard .stat-label {
+    color: var(--hospital-text-muted);
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.hospital-dashboard .stat-value {
+    color: var(--hospital-text);
+    font-size: 1.625rem;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+/* متغیرهای داخلی جدول Bootstrap 5.3 */
+.hospital-dashboard .table {
+    --bs-table-color: var(--hospital-text);
+    --bs-table-bg: transparent;
+    --bs-table-border-color: var(--hospital-border);
+    margin-bottom: 0;
+}
+
+.hospital-dashboard .table > :not(caption) > * > * {
+    padding: 1rem;
+}
+
+.hospital-dashboard .table-light,
+.hospital-dashboard .data-table thead {
+    --bs-table-color: var(--hospital-text-muted);
+    --bs-table-bg: var(--hospital-surface-hover);
+    --bs-table-border-color: var(--hospital-border);
+    font-size: 0.82rem;
+}
+
+.hospital-dashboard .table-hover > tbody > tr:hover > * {
+    --bs-table-bg-state: rgba(56, 189, 248, 0.06);
+}
+
+/* لینک‌های عملیات سریع */
+.hospital-dashboard .quick-action-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 0.85rem 1.15rem;
+    color: var(--hospital-text);
+    text-align: right;
+    text-decoration: none;
+    background-color: var(--hospital-surface-hover);
+    border: 1px solid var(--hospital-border);
+    border-radius: 0.75rem;
+    transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease,
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.hospital-dashboard .quick-action-link:hover {
+    color: var(--hospital-primary-light);
+    background-color: var(--hospital-surface);
+    border-color: var(--hospital-primary);
+    transform: translateX(-4px);
+}
+
+.hospital-dashboard .card-header .btn-outline-primary {
+    color: var(--hospital-primary-light);
+    border-color: var(--hospital-primary);
+}
+
+.hospital-dashboard .card-header .btn-outline-primary:hover {
+    color: #fff;
+    background-color: var(--hospital-primary);
+    border-color: var(--hospital-primary);
+}

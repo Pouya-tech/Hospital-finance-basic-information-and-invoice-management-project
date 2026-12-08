@@ -1,0 +1,21 @@
+/* روشن */
+.page-heading .page-title {
+    color: #1e293b !important;
+}
+
+.page-heading .page-subtitle {
+    color: #64748b !important;
+}
+
+/* تاریک — اگر از Bootstrap 5.3 استفاده می‌کنی */
+[data-bs-theme="dark"] .page-heading .page-title,
+.dark-theme .page-heading .page-title,
+.dark .page-heading .page-title {
+    color: #f8fafc !important;
+}
+
+[data-bs-theme="dark"] .page-heading .page-subtitle,
+.dark-theme .page-heading .page-subtitle,
+.dark .page-heading .page-subtitle {
+    color: #cbd5e1 !important;
+}

@@ -1,0 +1,158 @@
+@charset "UTF-8";
+/*
+ * Hospital Financial Management - Specialties Page Theme (Dark Mode)
+ */
+
+:root {
+    --hospital-bg: #0f172a;
+    --hospital-surface: #1e293b;
+    --hospital-surface-hover: #273548;
+    --hospital-primary: #176b87;
+    --hospital-primary-light: #38bdf8;
+    --hospital-teal: #159a9c;
+    --hospital-text: #f8fafc;
+    --hospital-text-muted: #94a3b8;
+    --hospital-border: rgba(148, 163, 184, 0.15);
+}
+
+/* کانتینر اصلی صفحه */
+.specialties-container {
+    background-color: var(--hospital-bg);
+    min-height: calc(100vh - 60px);
+    color: var(--hospital-text);
+}
+
+/* هدر صفحه و عنوان */
+.specialties-container h1 {
+    color: var(--hospital-text) !important;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+/* دکمه افزودن تخصص */
+.specialties-container .btn-primary {
+    background: linear-gradient(135deg, var(--hospital-primary), var(--hospital-teal)) !important;
+    border: none !important;
+    padding: 0.6rem 1.2rem;
+    font-weight: 600;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(23, 107, 135, 0.3);
+    transition: all 0.2s ease-in-out;
+}
+
+.specialties-container .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(23, 107, 135, 0.45);
+}
+
+/* کارت جدول مدرن */
+.specialties-card {
+    background-color: var(--hospital-surface) !important;
+    border: 1px solid var(--hospital-border) !important;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+}
+
+/* استایل جدول */
+.specialties-table {
+    margin-bottom: 0 !important;
+    color: var(--hospital-text) !important;
+    vertical-align: middle;
+}
+
+.specialties-table th {
+    background-color: rgba(15, 23, 42, 0.7) !important;
+    color: var(--hospital-text-muted) !important;
+    font-weight: 600;
+    border-bottom: 1px solid var(--hospital-border) !important;
+    padding: 1rem !important;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+}
+
+.specialties-table td {
+    border-bottom: 1px solid var(--hospital-border) !important;
+    padding: 1rem !important;
+    color: var(--hospital-text) !important;
+}
+
+.specialties-table tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+.specialties-table tbody tr:hover {
+    background-color: var(--hospital-surface-hover) !important;
+}
+
+/* دکمه‌های عملیات داخل جدول */
+.specialties-table .btn-warning {
+    background-color: rgba(245, 158, 11, 0.15) !important;
+    color: #f59e0b !important;
+    border: 1px solid rgba(245, 158, 11, 0.3) !important;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.specialties-table .btn-warning:hover {
+    background-color: #f59e0b !important;
+    color: #0f172a !important;
+}
+
+.specialties-table .btn-danger {
+    background-color: rgba(239, 68, 68, 0.15) !important;
+    color: #ef4444 !important;
+    border: 1px solid rgba(239, 68, 68, 0.3) !important;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.specialties-table .btn-danger:hover {
+    background-color: #ef4444 !important;
+    color: #fff !important;
+}
+
+/* پدجینیشن (صفحه‌بندی) مدرن */
+.specialties-container .pagination {
+    gap: 0.3rem;
+}
+
+.specialties-container .page-item .page-link {
+    background-color: var(--hospital-surface) !important;
+    border-color: var(--hospital-border) !important;
+    color: var(--hospital-text) !important;
+    border-radius: 8px;
+    transition: all 0.2s;
+}
+
+.specialties-container .page-item.active .page-link {
+    background: linear-gradient(135deg, var(--hospital-primary), var(--hospital-teal)) !important;
+    border-color: transparent !important;
+    color: #fff !important;
+    box-shadow: 0 4px 10px rgba(23, 107, 135, 0.3);
+}
+
+.specialties-container .page-item .page-link:hover {
+    background-color: var(--hospital-surface-hover) !important;
+    color: var(--hospital-primary-light) !important;
+}
+/* چیدمان سوییچ و متن در فرم ویرایش تخصص */
+.form-switch.custom-switch-rtl {
+    display: flex !important;
+    flex-direction: row-reverse !important;
+    align-items: center !important;
+    justify-content: flex-end;
+    gap: 0.6rem;
+    padding: 0 !important;
+}
+
+.form-switch.custom-switch-rtl .form-check-input {
+    float: none !important;
+    flex: 0 0 auto;
+    margin: 0 !important;
+}
+
+.form-switch.custom-switch-rtl .form-check-label {
+    margin: 0 !important;
+}

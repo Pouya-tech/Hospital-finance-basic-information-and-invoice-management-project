@@ -1,0 +1,113 @@
+@charset "UTF-8";
+/*
+ * Hospital Financial Management - Login Page Theme (Dark Mode)
+ */
+
+:root {
+    --hospital-bg: #0f172a;
+    --hospital-surface: #1e293b;
+    --hospital-surface-hover: #273548;
+    --hospital-primary: #176b87;
+    --hospital-primary-light: #38bdf8;
+    --hospital-teal: #159a9c;
+    --hospital-text: #f8fafc;
+    --hospital-text-muted: #94a3b8;
+    --hospital-border: rgba(148, 163, 184, 0.15);
+}
+
+/* پس‌زمینه کلی صفحه لاگین */
+body {
+    background-color: var(--hospital-bg) !important;
+    color: var(--hospital-text);
+    font-family: inherit;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* کارت لاگین شیشه‌ای و مدرن */
+.login-box .card {
+    background-color: var(--hospital-surface) !important;
+    border: 1px solid var(--hospital-border) !important;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3), 0 10px 10px -5px rgba(0, 0, 0, 0.2) !important;
+}
+
+/* هدر کارت لاگین */
+.login-box .card-header {
+    background-color: transparent !important;
+    border-bottom: 1px solid var(--hospital-border) !important;
+}
+
+.login-box .card-header h4 {
+    color: var(--hospital-text) !important;
+    font-size: 1.1rem;
+}
+
+/* فیلدها و اینپوت‌ها */
+.login-box .form-control {
+    background-color: #0f172a !important;
+    border-color: var(--hospital-border) !important;
+    color: var(--hospital-text) !important;
+}
+
+.login-box .form-control:focus {
+    background-color: #0f172a !important;
+    border-color: var(--hospital-primary-light) !important;
+    color: var(--hospital-text) !important;
+    box-shadow: 0 0 0 0.25rem rgba(56, 189, 248, 0.15) !important;
+}
+
+/* لیبل‌های فیلد شناور */
+.login-box .form-floating label {
+    color: var(--hospital-text-muted) !important;
+}
+
+.login-box .form-floating > .form-control:focus ~ label,
+.login-box .form-floating > .form-control:not(:placeholder-shown) ~ label {
+    color: var(--hospital-primary-light) !important;
+}
+
+/* آیکون‌ها و اکشن‌های اینپوت‌گروپ */
+.login-box .input-group-text {
+    background-color: #0f172a !important;
+    border-color: var(--hospital-border) !important;
+    color: var(--hospital-text-muted) !important;
+}
+
+#togglePassword {
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+#togglePassword:hover {
+    color: var(--hospital-primary-light) !important;
+}
+
+/* متن راهنما */
+.login-box .login-box-msg,
+.login-box .form-check-label,
+.login-box .text-muted {
+    color: var(--hospital-text-muted) !important;
+}
+
+/* دکمه ورود اصلی */
+.login-box .btn-primary {
+    background-color: var(--hospital-primary) !important;
+    border: none !important;
+    transition: all 0.2s ease-in-out;
+}
+
+.login-box .btn-primary:hover {
+    background-color: var(--hospital-teal) !important;
+    transform: translateY(-1px);
+}
+
+/* فوتر کارت و لینک‌ها */
+.login-box .border-top {
+    border-color: var(--hospital-border) !important;
+}
+
+.login-box a.text-primary {
+    color: var(--hospital-primary-light) !important;
+}

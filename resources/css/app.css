@@ -1,0 +1,34 @@
+/* ==========================================
+   1.    (Requirements (import, source)
+   ========================================== */
+@import "tailwindcss";
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+/* ==========================================
+   2.   (Admin Layouts)
+   ========================================== */
+@import "./admin/layouts/hospital-dashboard.css";
+@import "./admin/layouts/specialties-create.css";
+@import "./admin/layouts/admissions-show.css";
+@import "./admin/layouts/invoice-show.css";
+@import "./admin/layouts/profile-card.css";
+@import "./admin/layouts/profile-edit.css";
+@import "./admin/layouts/sidebar.css";
+@import "./admin/layouts/header.css";
+/* ==========================================
+   3.    (Admin auth page)
+   ========================================== */
+@import "./admin/auth/login.css";
+/* ==========================================
+   4.    (Admin text )
+   ========================================== */
+@import "./admin/texts/page-title.css";
+
+@theme {
+    --font-sans:
+        "Instrument Sans", ui-sans-serif, system-ui, sans-serif,
+        "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol",
+        "Noto Color Emoji";
+}

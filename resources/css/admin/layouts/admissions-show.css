@@ -1,0 +1,326 @@
+/* =========================================================
+   1. متغیرها و رنگ‌ها بر اساس تم لایت و دارک (AdminLTE / BS5)
+   ========================================================= */
+
+/* پیش‌فرض: لایت مود (Light Mode) */
+:root {
+    --adm-card-bg: #ffffff;
+    --adm-header-bg: #f8fafc;
+    --adm-border-color: #e2e8f0;
+    --adm-text-main: #0f172a;
+    --adm-text-muted: #64748b;
+    --adm-input-bg: #ffffff;
+    --adm-input-border: #cbd5e1;
+    --adm-table-th-bg: #f8fafc;
+    --adm-table-th-color: #334155;
+    --adm-table-border: #f1f5f9;
+}
+
+/* دارک مود (Dark Mode) - هماهنگ با تم تیره عکس */
+[data-bs-theme="dark"] {
+    --adm-card-bg: #1e293b;
+    --adm-header-bg: #172033;
+    --adm-border-color: #334155;
+    --adm-text-main: #f8fafc;
+    --adm-text-muted: #94a3b8;
+    --adm-input-bg: #0f172a;
+    --adm-input-border: #334155;
+    --adm-table-th-bg: #172033;
+    --adm-table-th-color: #cbd5e1;
+    --adm-table-border: #334155;
+}
+
+/* =========================================================
+   2. استایل عمومی و کانتینر
+   ========================================================= */
+.admission-show {
+    color: var(--adm-text-main);
+}
+
+/* کارت‌ها */
+.admission-card {
+    background-color: var(--adm-card-bg) !important;
+    border: 1px solid var(--adm-border-color) !important;
+    border-radius: 0.85rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.admission-card > .card-header {
+    background-color: var(--adm-header-bg) !important;
+    border-bottom: 1px solid var(--adm-border-color) !important;
+    padding: 0.95rem 1.25rem;
+}
+
+.admission-card > .card-header h2,
+.admission-card > .card-header h3 {
+    color: var(--adm-text-main) !important;
+    font-size: 0.95rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+.admission-card > .card-body {
+    background-color: var(--adm-card-bg) !important;
+    padding: 1.25rem;
+}
+
+/* =========================================================
+   3. جزئیات پرونده (کارت راست)
+   ========================================================= */
+.admission-details {
+    display: grid;
+    gap: 0.85rem;
+}
+
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding-bottom: 0.55rem;
+    border-bottom: 1px dashed var(--adm-border-color);
+}
+
+.detail-row:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.detail-row dt {
+    color: var(--adm-text-muted) !important;
+    font-weight: 500;
+    font-size: 0.875rem;
+    margin: 0;
+}
+
+.detail-row dd {
+    color: var(--adm-text-main) !important;
+    font-weight: 600;
+    font-size: 0.875rem;
+    margin: 0;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+/* =========================================================
+   4. پیش‌نمایش مالی (کارت وسط)
+   ========================================================= */
+.finance-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.55rem 0;
+    font-size: 0.875rem;
+    color: var(--adm-text-muted);
+}
+
+.finance-row strong {
+    color: var(--adm-text-main);
+    font-weight: 600;
+}
+
+.finance-row-total {
+    margin: 0.4rem 0;
+    padding: 0.75rem 0;
+    border-top: 1px solid var(--adm-border-color);
+    border-bottom: 1px solid var(--adm-border-color);
+    font-size: 0.95rem;
+    color: var(--adm-text-main);
+    font-weight: 700;
+}
+
+.finance-row-total strong {
+    color: var(--adm-text-main);
+    font-size: 1.05rem;
+}
+
+.finance-row-patient span {
+    color: #38bdf8;
+    font-weight: 600;
+}
+
+.finance-row-patient strong {
+    color: #38bdf8 !important;
+    font-size: 1.15rem;
+    font-weight: 800;
+}
+
+/* =========================================================
+   5. عملیات و اینپوت‌ها (کارت چپ)
+   ========================================================= */
+.admission-card .form-label {
+    color: var(--adm-text-main) !important;
+    font-size: 0.875rem;
+    font-weight: 600;
+}
+
+.admission-card .form-control,
+.admission-card .form-select {
+    background-color: var(--adm-input-bg) !important;
+    color: var(--adm-text-main) !important;
+    border: 1px solid var(--adm-input-border) !important;
+    border-radius: 0.5rem;
+}
+
+.admission-card .form-control:focus,
+.admission-card .form-select:focus {
+    border-color: #38bdf8 !important;
+    box-shadow: 0 0 0 0.2rem rgba(56, 189, 248, 0.2) !important;
+}
+
+/* =========================================================
+   6. جدول‌های خدمات و جراحی‌ها
+   ========================================================= */
+.admission-table {
+    margin-bottom: 0;
+    background-color: var(--adm-card-bg);
+}
+
+.admission-table thead th {
+    white-space: nowrap;
+    background-color: var(--adm-table-th-bg) !important;
+    color: var(--adm-table-th-color) !important;
+    font-weight: 700;
+    font-size: 0.875rem;
+    border-bottom: 1px solid var(--adm-border-color) !important;
+    padding: 0.9rem 1rem;
+}
+
+.admission-table tbody td {
+    color: var(--adm-text-main);
+    border-bottom: 1px solid var(--adm-table-border);
+    padding: 0.9rem 1rem;
+    font-size: 0.875rem;
+    vertical-align: middle;
+}
+
+/* پیام خالی بودن جدول */
+.admission-table tbody tr td[colspan] {
+    color: var(--adm-text-muted);
+}
+
+/* ریسپانسیو موبایل */
+@media (max-width: 767.98px) {
+    .admission-card > .card-body {
+        padding: 1rem;
+    }
+    .detail-row {
+        gap: 0.75rem;
+    }
+}
+/* تنظیم رنگ عنوان پرونده متناسب با لایت و دارک */
+.admission-show h1 {
+    color: var(--adm-text-main) !important;
+}
+/* ========================================================
+   بخش جراحی‌ها و جدول پزشکان (پشتیبانی لایت‌مود و دارک‌مود)
+   ======================================================== */
+
+/* ۱. متغیرهای حالت لایت (پیش‌فرض) */
+html[data-bs-theme="light"] .surgery-section,
+:root .surgery-section {
+    --surg-card-bg: #ffffff;
+    --surg-card-border: #e2e8f0;
+    --surg-text-primary: #1e293b;
+    --surg-text-secondary: #64748b;
+    --surg-table-header-color: #475569;
+    --surg-table-border: #f1f5f9;
+    --surg-table-row-hover: rgba(0, 0, 0, 0.02);
+    --surg-hospital-row: #475569;
+    --surg-badge-insured-bg: #e0f2fe;
+    --surg-badge-insured-color: #0369a1;
+    --surg-badge-uninsured-bg: #f8fafc;
+    --surg-badge-uninsured-color: #64748b;
+    --surg-badge-uninsured-border: #cbd5e1;
+}
+
+/* ۲. متغیرهای حالت دارک (دقیقاً مشابه اسکرین‌شات تم مشکی شما) */
+html[data-bs-theme="dark"] .surgery-section {
+    --surg-card-bg: #1e2329;              /* پس‌زمینه کادر اصلی */
+    --surg-card-border: #2d3239;
+    --surg-text-primary: #e6edf3;
+    --surg-text-secondary: #8b949e;
+    --surg-table-header-color: #8b949e;
+    --surg-table-border: #2b3036;
+    --surg-table-row-hover: rgba(255, 255, 255, 0.03);
+    --surg-hospital-row: #9ca3af;
+    --surg-badge-insured-bg: #0c4a6e;
+    --surg-badge-insured-color: #7dd3fc;
+    --surg-badge-uninsured-bg: #21262d;
+    --surg-badge-uninsured-color: #8b949e;
+    --surg-badge-uninsured-border: #30363d;
+}
+
+/* ۳. استایل‌های ساختاری کارت جراحی */
+.surgery-section .surgery-card-box {
+    background-color: var(--surg-card-bg) !important;
+    border-color: var(--surg-card-border) !important;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.surgery-section .surgery-header,
+.surgery-section .add-doctor-box {
+    border-color: var(--surg-card-border) !important;
+}
+
+.surgery-section .surgery-title,
+.surgery-section .surgery-price {
+    color: var(--surg-text-primary) !important;
+}
+
+/* ۴. بج‌های وضعیت بیمه */
+.surgery-section .badge-insurance-active {
+    background-color: var(--surg-badge-insured-bg) !important;
+    color: var(--surg-badge-insured-color) !important;
+    font-weight: 500;
+}
+
+.surgery-section .badge-insurance-inactive {
+    background-color: var(--surg-badge-uninsured-bg) !important;
+    color: var(--surg-badge-uninsured-color) !important;
+    border: 1px solid var(--surg-badge-uninsured-border) !important;
+    font-weight: 500;
+}
+
+/* ۵. استایل‌های اختصاصی جدول پزشکان و سهم بیمارستان */
+.surgery-section .surgery-doctors-table {
+    color: var(--surg-text-primary);
+}
+
+.surgery-section .surgery-doctors-table thead {
+    color: var(--surg-table-header-color);
+    border-color: var(--surg-table-border) !important;
+}
+
+.surgery-section .surgery-doctors-table tbody tr {
+    transition: background-color 0.15s ease-in-out;
+}
+
+.surgery-section .surgery-doctors-table tbody tr:hover {
+    background-color: var(--surg-table-row-hover);
+}
+
+.surgery-section .surgery-doctors-table td.doctor-name {
+    color: var(--surg-text-primary);
+}
+
+.surgery-section .surgery-doctors-table td.doctor-specialty {
+    color: var(--surg-text-secondary);
+}
+
+.surgery-section .surgery-doctors-table tfoot {
+    border-color: var(--surg-table-border) !important;
+    color: var(--surg-text-primary);
+}
+
+.surgery-section .surgery-doctors-table tfoot .hospital-share-row {
+    color: var(--surg-hospital-row) !important;
+}
+
+/* ۶. فرم و فیلد انتخاب پزشک */
+.surgery-section .add-doctor-box .form-select {
+    border-color: var(--surg-card-border);
+}

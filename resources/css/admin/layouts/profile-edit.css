@@ -1,0 +1,88 @@
+/* resources/css/profile-edit.css */
+
+/* ========================================================
+   ۱. حالت لایت (Light Mode)
+   ======================================================== */
+html[data-bs-theme="light"] .profile-edit-page {
+    --pe-bg-card: #ffffff;
+    --pe-border-card: #e2e8f0;
+    --pe-title-color: #1e293b;
+    --pe-label-color: #334155;
+    --pe-input-bg: #f8fafc;
+    --pe-input-border: #cbd5e1;
+    --pe-input-text: #0f172a;
+    --pe-input-focus-border: #0d6efd;
+    --pe-input-focus-shadow: rgba(13, 110, 253, 0.15);
+}
+
+/* ========================================================
+   ۲. حالت دارک (Dark Mode)
+   ======================================================== */
+html[data-bs-theme="dark"] .profile-edit-page {
+    --pe-bg-card: #1e293b;
+    --pe-border-card: #334155;
+    --pe-title-color: #f8fafc;
+    --pe-label-color: #cbd5e1;
+    --pe-input-bg: #0f172a;
+    --pe-input-border: #475569;
+    --pe-input-text: #f1f5f9;
+    --pe-input-focus-border: #38bdf8;
+    --pe-input-focus-shadow: rgba(56, 189, 248, 0.2);
+}
+
+/* ========================================================
+   ۳. استایل‌های اختصاصی با اولویت قطعی
+   ======================================================== */
+
+/* کارت‌ها */
+.profile-edit-page .card {
+    background-color: var(--pe-bg-card) !important;
+    border: 1px solid var(--pe-border-card) !important;
+    border-radius: 0.75rem !important;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05) !important;
+}
+
+/* هدر کارت‌ها و حل مشکل ناخوانا بودن عنوان */
+.profile-edit-page .card-header {
+    background-color: transparent !important;
+    border-bottom: 1px solid var(--pe-border-card) !important;
+    padding: 1rem 1.25rem !important;
+}
+
+.profile-edit-page .card-title {
+    color: var(--pe-title-color) !important;
+    font-weight: 700 !important;
+    font-size: 1.1rem !important;
+}
+
+/* برچسب فیلدها (لیبل‌ها) */
+.profile-edit-page .form-label {
+    color: var(--pe-label-color) !important;
+    font-weight: 600 !important;
+    margin-bottom: 0.4rem !important;
+    font-size: 0.9rem !important;
+}
+
+/* فیلدهای ورودی (اینپوت‌ها) */
+.profile-edit-page .form-control {
+    background-color: var(--pe-input-bg) !important;
+    border: 1px solid var(--pe-input-border) !important;
+    color: var(--pe-input-text) !important;
+    border-radius: 0.5rem !important;
+    padding: 0.6rem 0.85rem !important;
+    font-size: 0.95rem !important;
+    transition: all 0.2s ease-in-out !important;
+}
+
+.profile-edit-page .form-control:focus {
+    background-color: var(--pe-input-bg) !important;
+    border-color: var(--pe-input-focus-border) !important;
+    box-shadow: 0 0 0 0.25rem var(--pe-input-focus-shadow) !important;
+    color: var(--pe-input-text) !important;
+}
+
+/* دکمه‌ها */
+.profile-edit-page .btn {
+    border-radius: 0.5rem !important;
+    padding: 0.55rem 1.25rem !important;
+}

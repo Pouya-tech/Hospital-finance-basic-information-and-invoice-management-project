@@ -1,0 +1,5 @@
+.user-header.text-bg-primary{
+    background-color: var(--hospital-primary) !important;
+    border-color: var(--hospital-primary) !important;
+}
+

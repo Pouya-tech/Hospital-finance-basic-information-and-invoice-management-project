@@ -1,0 +1,106 @@
+/* resources/css/header.css */
+
+/* ظاهر تکمیلی هدر؛ جایگاه و ساختار را AdminLTE مدیریت می‌کند */
+.app-header {
+    z-index: 1030;
+    border-bottom: 1px solid var(--bs-border-color);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+/* فاصله و اندازهٔ لینک‌های نوار بالا */
+.app-header .navbar-nav {
+    align-items: center;
+}
+
+.app-header .navbar-nav .nav-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 2.5rem;
+    padding: 0.5rem 0.75rem;
+    border-radius: 0.5rem;
+    transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.app-header .navbar-nav .nav-link:hover,
+.app-header .navbar-nav .nav-link:focus-visible {
+    background-color: var(--bs-tertiary-bg);
+}
+
+/* آواتار کاربر */
+.app-header .user-menu .user-image {
+    width: 2rem;
+    height: 2rem;
+    object-fit: cover;
+    border: 2px solid var(--bs-border-color);
+    transition: border-color 0.2s ease;
+}
+
+.app-header .user-menu > .nav-link:hover .user-image {
+    border-color: var(--bs-primary);
+}
+
+/* منوی بازشونده */
+.app-header .dropdown-menu {
+    --bs-dropdown-border-color: var(--bs-border-color);
+    --bs-dropdown-link-color: var(--bs-body-color);
+    --bs-dropdown-link-hover-color: var(--bs-emphasis-color);
+    --bs-dropdown-link-hover-bg: var(--bs-tertiary-bg);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.12);
+}
+
+.app-header .dropdown-item {
+    text-align: right;
+}
+
+/* بخش مشخصات کاربر در منوی پروفایل */
+.app-header .user-menu .user-header {
+    padding: 1.25rem 1rem;
+    text-align: center;
+}
+
+.app-header .user-menu .user-header img {
+    width: 5rem;
+    height: 5rem;
+    object-fit: cover;
+    border: 3px solid rgba(255, 255, 255, 0.25);
+}
+
+.app-header .user-menu .user-header p {
+    margin: 0.5rem 0 0;
+    font-weight: 600;
+}
+
+.app-header .user-menu .user-header p small {
+    display: block;
+    margin-top: 0.25rem;
+    font-weight: 400;
+}
+
+/* بخش پایین منوی کاربر */
+.app-header .user-menu .user-footer {
+    gap: 0.5rem;
+    padding: 0.75rem;
+    border-top: 1px solid var(--bs-border-color);
+}
+
+.app-header .user-menu .user-footer form {
+    margin: 0;
+}
+
+/* در صفحه‌های کوچک، نام کاربر مخفی می‌ماند */
+@media (max-width: 575.98px) {
+    .app-header .navbar-nav .nav-link {
+        padding-inline: 0.5rem;
+    }
+}
+
+/* جلوگیری از خروج منوها از محدوده صفحه */
+.app-header .dropdown {
+    position: relative;
+}
+
+.app-header .dropdown-menu {
+    left: 0 !important;
+    right: auto !important;
+}
