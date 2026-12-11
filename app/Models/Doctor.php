@@ -7,6 +7,7 @@ use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\BelongsToMany;
+use Illuminate\Database\Eloquent\Relations\HasMany;
 
 class Doctor extends Model
 {
@@ -53,5 +54,15 @@ class Doctor extends Model
     public function scopeActive(Builder $query): Builder
     {
         return $query->where('is_active', true);
+    }
+
+    public function invoices(): HasMany
+    {
+        return $this->hasMany(DoctorInvoice::class);
+    }
+
+    public function uninvoicedSurgeryDoctors(): HasMany
+    {
+        return $this->hasMany(SurgeryDoctor::class, 'doctor_id')->whereNull('invoiced_at');
     }
 }

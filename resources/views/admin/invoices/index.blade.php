@@ -73,7 +73,7 @@
                             <th class="text-center">مبلغ کل</th>
                             <th class="text-center">سهم بیمه</th>
                             <th class="text-center">سهم بیمار</th>
-                            <th class="text-center">دریافت‌شده</th>
+                            <th class="text-center">پرداخت شده</th>
                             <th class="text-center">مانده</th>
                             <th class="text-center">وضعیت</th>
                             <th class="text-center" style="width: 100px;">عملیات</th>
@@ -82,6 +82,9 @@
 
                     <tbody>
                         @forelse ($invoices as $invoice)
+                            @php
+                                $remaining = $invoice->remainingAmount();
+                            @endphp
                             <tr>
                                 <td class="text-center">
                                     <span class="badge bg-light text-dark border px-2 py-1 font-monospace">
@@ -98,7 +101,8 @@
                                 </td>
 
                                 <td class="text-center fw-bold">
-                                    {{ number_format(($invoice->services_total ?? 0) + ($invoice->surgery_total ?? 0)) }} تومان
+                                    {{ number_format(($invoice->services_total ?? 0) + ($invoice->surgery_total ?? 0)) }}
+                                    تومان
                                 </td>
 
                                 <td class="text-center">
@@ -113,8 +117,9 @@
                                     {{ number_format($invoice->payments->sum('amount')) }} تومان
                                 </td>
 
-                                <td class="text-center fw-bold text-primary">
-                                    {{ number_format(max(0, ($invoice->patient_amount ?? 0) - $invoice->payments->sum('amount'))) }} تومان
+                                <td class="text-center fw-bold {{ $remaining > 0 ? 'text-danger' : 'text-muted' }}">
+                                    {{ number_format(max(0, ($invoice->patient_amount ?? 0) - $invoice->payments->sum('amount'))) }}
+                                    تومان
                                 </td>
 
                                 <td class="text-center">
@@ -145,21 +150,21 @@
                                     </a>
                                 </td>
                             </tr>
-                        @empty
-                            <tr>
-                                <td colspan="10" class="text-center text-muted py-5">
-                                    <i class="bi bi-receipt display-6 d-block mb-2 opacity-50"></i>
-                                    صورتحسابی با این مشخصات یافت نشد.
-                                </td>
-                            </tr>
-                        @endforelse
-                    </tbody>
-                </table>
+                            @empty
+                                <tr>
+                                    <td colspan="10" class="text-center text-muted py-5">
+                                        <i class="bi bi-receipt display-6 d-block mb-2 opacity-50"></i>
+                                        صورتحسابی با این مشخصات یافت نشد.
+                                    </td>
+                                </tr>
+                            @endforelse
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="mt-4 d-flex justify-content-center">
+                {{ $invoices->onEachSide(1)->links('pagination::bootstrap-5') }}
             </div>
         </div>
-
-        <div class="mt-4 d-flex justify-content-center">
-            {{ $invoices->onEachSide(1)->links('pagination::bootstrap-5') }}
-        </div>
-    </div>
-@endsection
+    @endsection

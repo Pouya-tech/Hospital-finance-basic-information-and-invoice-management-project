@@ -39,6 +39,14 @@
                         <p>صورتحساب‌ها</p>
                     </a>
                 </li>
+                <li class="nav-item">
+                    <a href="{{ route('admin.doctor-invoices.index') }}"
+                        class="nav-link {{ request()->routeIs('admin.doctor-invoices.*') ? 'active' : '' }}">
+
+                        <i class="nav-icon bi bi-receipt"></i>
+                        <p>تسویه پزشکان</p>
+                    </a>
+                </li>
 
                 @php
                     $moreIsActive = request()->routeIs(

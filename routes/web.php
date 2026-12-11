@@ -11,6 +11,8 @@ use App\Http\Controllers\Admin\PatientController;
 use App\Http\Controllers\Admin\ServiceController;
 use App\Http\Controllers\Admin\AdmissionController;
 use App\Http\Controllers\Admin\PatientInvoiceController;
+use App\Http\Controllers\Admin\DoctorInvoiceController;
+
 
 Route::middleware('guest')->as('admin.')->group(function () {
     Route::get('/login', [AuthController::class, 'showLoginForm'])->name('login');
@@ -83,4 +85,15 @@ Route::middleware('auth')->prefix('admin')->as('admin.')->group(function () {
         ->name('invoices.payments.store');
 
     Route::get('invoices', [PatientInvoiceController::class, 'index'])->name('invoices.index');
+
+    // صورتحساب پزشکان
+    Route::prefix('doctor-invoices')->name('doctor-invoices.')->group(function () {
+        Route::get('/', [DoctorInvoiceController::class, 'index'])->name('index');
+        Route::get('/create', [DoctorInvoiceController::class, 'create'])->name('create');
+        Route::post('/', [DoctorInvoiceController::class, 'store'])->name('store');
+        Route::get('/{doctorInvoice}', [DoctorInvoiceController::class, 'show'])->name('show');
+
+        Route::post('/{doctorInvoice}/payments', [DoctorInvoiceController::class, 'storePayment'])
+            ->name('payments.store');
+    });
 });

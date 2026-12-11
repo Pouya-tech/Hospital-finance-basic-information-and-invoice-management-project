@@ -104,10 +104,9 @@
                                 </a>
                             </div>
                             <div class="invoice-info-row">
-                                <span class="item-label">دوره بستری</span>
+                                <span class="item-label">دوره بستری تا</span>
                                 <span class="item-value" dir="ltr">
-                                    {{ $invoice->admission->admitted_at_jalalie ?? $invoice->admission->admitted_at }}
-                                    تا
+                                    
                                     {{ $invoice->admission->discharged_at_jalalie ?? ($invoice->admission->discharged_at ?? '—') }}
                                 </span>
                             </div>

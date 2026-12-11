@@ -157,7 +157,7 @@
                             <span><i class="bi bi-person-plus-fill ms-2 text-primary"></i> ثبت پذیرش و پرونده جدید</span>
                             <i class="bi bi-chevron-left small"></i>
                         </a>
-                        <a href="#" class="quick-action-link">
+                        <a href="{{ route('admin.invoices.index') }}" class="quick-action-link">
                             <span><i class="bi bi-receipt ms-2 text-success"></i> صدور صورتحساب و تسویه</span>
                             <i class="bi bi-chevron-left small"></i>
                         </a>

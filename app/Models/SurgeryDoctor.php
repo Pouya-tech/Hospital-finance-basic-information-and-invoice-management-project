@@ -4,6 +4,7 @@ namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
+use Illuminate\Database\Eloquent\Relations\HasOne;
 use Illuminate\Database\Eloquent\Relations\Pivot;
 
 class SurgeryDoctor extends Pivot
@@ -35,5 +36,10 @@ class SurgeryDoctor extends Pivot
     public function doctor(): BelongsTo
     {
         return $this->belongsTo(Doctor::class);
+    }
+    
+    public function invoiceItem(): HasOne
+    {
+        return $this->hasOne(DoctorInvoice::class);
     }
 }
